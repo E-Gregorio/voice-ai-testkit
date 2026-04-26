@@ -1,0 +1,49 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "voice-ai-testkit"
+version = "0.1.0"
+description = "Open-source toolkit for stress testing and quality evaluation of Voice AI agents."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+authors = [
+    { name = "Elyer Gregorio Maldonado", email = "elyer.g.maldonado@gmail.com" }
+]
+keywords = [
+    "voice-ai", "testing", "qa", "stress-test", "elevenlabs",
+    "llm", "conversational-ai", "performance"
+]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Software Development :: Testing",
+    "Topic :: Software Development :: Quality Assurance",
+]
+dependencies = [
+    "click>=8.1.0",
+    "rich>=13.7.0",
+    "httpx>=0.27.0",
+    "elevenlabs>=1.0.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0.0", "pytest-asyncio>=0.23.0"]
+
+[project.urls]
+Homepage = "https://github.com/E-Gregorio/voice-ai-testkit"
+Repository = "https://github.com/E-Gregorio/voice-ai-testkit"
+Issues = "https://github.com/E-Gregorio/voice-ai-testkit/issues"
+
+[project.scripts]
+voicetest = "voice_ai_testkit.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/voice_ai_testkit"]
