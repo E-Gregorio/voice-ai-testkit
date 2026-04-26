@@ -12,7 +12,7 @@
 
 ![voice-ai-testkit stress test in mock mode](docs/demo.png)
 
-*Output of `voicetest stress --provider mock --concurrent 5 --requests 20` — 20 simulated calls completed in 0.92s with full latency breakdown.*
+*Output of `voicetest stress --provider mock --concurrent 5 --requests 20` â€” 20 simulated calls completed in 0.92s with full latency breakdown.*
 
 ## Why this exists
 
